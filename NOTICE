@@ -1,0 +1,26 @@
+dada-aosp hardware_xiaomi
+Copyright (C) 2026 dada-aosp
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE),
+except where individual files carry their own license headers.
+
+Upstream attribution and modification notice (Apache License 2.0, Section 4):
+
+1. LineageOS and xiaomi-dada Xiaomi hardware HALs
+   - https://github.com/LineageOS/android_hardware_xiaomi
+   - https://github.com/xiaomi-dada/android_hardware_xiaomi
+
+   This repository is derived from LineageOS/android_hardware_xiaomi and
+   xiaomi-dada/android_hardware_xiaomi. Original copyright headers for The
+   LineageOS Project, The Android Open Source Project, Qualcomm Innovation
+   Center, Inc., and individual contributors (including bengris32) are retained
+   in each source file. Modifications in this repository adapt the tree for
+   Qualcomm CodeLinaro Android 17 and Xiaomi 15 (dada), including Soong
+   namespace cleanup and vibrator waveform tuning.
+
+2. Third-party BSD-licensed components
+   - vibrator/effect/effect.cpp and vibrator/effect/effect.h include code
+     copyrighted by The Linux Foundation under BSD-3-Clause terms, as stated in
+     those file headers.
+   - vibrator/effect/effect.cpp also contains Qualcomm Innovation Center, Inc.
+     changes under BSD-3-Clause-Clear terms.
